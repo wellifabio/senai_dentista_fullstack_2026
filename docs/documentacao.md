@@ -17,6 +17,9 @@ Documentação básica do sistema de agendamento de consultas para a Clínica de
 - Linguagem de Programação: Node.js JavaScript 
     - Versão: v26.13.1
 
+## MER DER Conceitual - versão Draw.io
+![DER](./mer_der_conceitual.png)
+
 <details><summary><h2>MER DER Conceitual</h2></summary>
 
 ```mermaid
@@ -66,10 +69,8 @@ flowchart LR
 
 </details>
 
-## MER DER Conceitual - versão Draw.io
-![DER](./mer_der_conceitual.png)
+<details><summary><h2>UML - Diagrama de Atividades</h2></summary>
 
-## UML - Diagrama de Atividades
 Diagrama de atividades com os passos para **agendar uma consulta** que seria a atividade principal do sistema.
 ```mermaid
 flowchart TD
@@ -109,5 +110,6 @@ flowchart TD
     class Decisao,ValidarToken,Decisao2 decisao;
     class t1,t2 quadros;
 
-
 ```
+
+</details>
